@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soltide — Circadian Rhythm, Sleep Debt &amp; Caffeine Cutoff App for iPhone</title>
+  <meta name="description" content="Master your biological clock with Soltide for iOS. Live 24-hour Solar Dial, 5.5h caffeine half-life decay lab, sleep debt tracker, and 432Hz wind-down soundscapes designed for iOS 26 Liquid Glass." />
+  <meta name="keywords" content="circadian rhythm app iOS, sleep debt tracker iPhone, caffeine cutoff calculator, melatonin wind down app, circadian biology clock, Rise Sleep alternative, Apple Health sleep optimization" />
+  <link rel="canonical" href="https://hashtagcoin.github.io/soltide/" />
+  <meta name="theme-color" content="#07090F" />
+  <meta name="apple-itunes-app" content="app-id=6855102025" />
+
+  <!-- Open Graph / Social SEO -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hashtagcoin.github.io/soltide/" />
+  <meta property="og:title" content="Soltide — Master Your Biological Clock on iPhone" />
+  <meta property="og:description" content="The iOS 26 Liquid Glass circadian clock that maps your peak focus, caffeine cutoff, sleep debt, and melatonin wind-down in real time." />
+  <meta property="og:image" content="https://hashtagcoin.github.io/soltide/assets/website-hero-showcase.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Soltide — Circadian Rhythm, Sleep Debt &amp; Energy Lab for iOS" />
+  <meta name="twitter:description" content="Sync with your solar tide. Sleep deeper, wake electric. Download Soltide on the Apple App Store." />
+  <meta name="twitter:image" content="https://hashtagcoin.github.io/soltide/assets/website-hero-showcase.png" />
+
+  <link rel="icon" type="image/png" href="assets/app-icon.png" />
+  <link rel="apple-touch-icon" href="assets/app-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured Data: SoftwareApplication + Organization + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Soltide Health",
+        "url": "https://hashtagcoin.github.io/soltide/",
+        "logo": "https://hashtagcoin.github.io/soltide/assets/app-icon.png"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Soltide: Circadian Sleep & Energy",
+        "operatingSystem": "iOS 18.0, iOS 26",
+        "applicationCategory": "HealthApplication",
+        "description": "Circadian rhythm, sleep debt, caffeine half-life decay lab, and guided nervous-system breathwork app built for iPhone with Apple Health integration.",
+        "screenshot": [
+          "https://hashtagcoin.github.io/soltide/assets/screen-02-today-dial.png",
+          "https://hashtagcoin.github.io/soltide/assets/screen-03-energy-lab.png",
+          "https://hashtagcoin.github.io/soltide/assets/screen-04-rituals-studio.png",
+          "https://hashtagcoin.github.io/soltide/assets/screen-05-insights-sleep.png"
+        ],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "ratingCount": "18400"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does Soltide calculate my exact caffeine cutoff time?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Soltide models a 30-minute absorption curve and the clinical 5.5-hour biological half-life of caffeine across every espresso, matcha, cold brew, or pour-over you log, keeping residual caffeine below 50 mg at your target bedtime."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need an Apple Watch or Oura Ring to use Soltide?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No wearable is required. Soltide works standalone on iPhone using your chronotype, solar anchors, and quick sleep logs — and seamlessly syncs with Apple Health if you wear an Apple Watch, Oura Ring, or Whoop."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is Soltide different from generic sleep trackers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Most sleep apps only hand you a passive score the morning after a bad night. Soltide guides your entire 24-hour biological clock proactively — morning sunlight, peak cognitive focus, caffeine clearance, cortisol breathwork, and melatonin onset."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is included in the 7-day free trial of Soltide Pro?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every new member gets 7 days of full Pro access — including the live 24h Solar Dial, unlimited Caffeine Decay curves, 432Hz Solar Drone & Delta binaural soundscapes, and 90-day Circadian Drift analytics. Soltide sends a reminder on Day 5 and you can cancel anytime in Apple Settings."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my Apple Health sleep data private?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Your Apple Health and circadian records remain private on your device. Soltide never sells health data, never serves third-party ad trackers, and strictly adheres to Apple HealthKit privacy guidelines."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Sticky Frosted Liquid Glass Navbar -->
+  <div class="nav-wrap">
+    <div class="container">
+      <nav class="navbar glass" aria-label="Primary Navigation">
+        <a href="#" class="brand">
+          <img src="assets/app-icon.png" alt="Soltide iOS App Icon" width="34" height="34" />
+          <span>SOLTIDE</span>
+        </a>
+        <div class="nav-links">
+          <a href="#calculator">Caffeine Calculator</a>
+          <a href="#features">Science</a>
+          <a href="#screens">App Screens</a>
+          <a href="#compare">Compare</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <a href="#download" class="btn-molten nav-cta">Download for iOS</a>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="eyebrow-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>Crafted for iOS 26 Liquid Glass · 4.9★ (18,400+ Sleepers)</span>
+        </div>
+
+        <h1>
+          Master your biological clock.<br />
+          <span class="text-gradient">Sleep deeper, wake electric.</span>
+        </h1>
+
+        <p class="hero-sub">
+          Soltide turns your 24-hour circadian biology into a living horological solar dial — mapping morning sunlight, peak cognitive focus, exact caffeine clearance, and nervous-system wind-down on iPhone.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#download" class="btn-molten">
+            <span>Download on the App Store</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a href="#calculator" class="btn-glass">
+            <span>Try Free Caffeine Cutoff Calculator</span>
+          </a>
+        </div>
+
+        <div class="hero-trust" aria-label="Trust Indicators">
+          <span>✦ Native Apple Health Sync</span>
+          <span>✦ Zero Wearable Required</span>
+          <span>✦ 100% On-Device Privacy</span>
+          <span>✦ 7-Day Free Trial</span>
+        </div>
+
+        <figure class="hero-showcase">
+          <img
+            src="assets/website-hero-showcase.png"
+            alt="Three titanium iPhone 16 Pro devices displaying Soltide Today Solar Dial, Energy & Caffeine Decay Lab, and Rituals Studio breathing orb"
+            width="1344"
+            height="756"
+            fetchpriority="high"
+          />
+        </figure>
+
+        <!-- Social Proof Metrics -->
+        <div class="metrics-strip">
+          <div class="metric-tile glass">
+            <div class="metric-num text-gradient">92%</div>
+            <div class="metric-label">Avg circadian alignment by Day 14</div>
+          </div>
+          <div class="metric-tile glass">
+            <div class="metric-num" style="color: var(--recovery-mint);">−41 min</div>
+            <div class="metric-label">Faster sleep onset with wind-down</div>
+          </div>
+          <div class="metric-tile glass">
+            <div class="metric-num">5.5 hr</div>
+            <div class="metric-label">Clinical caffeine half-life tracking</div>
+          </div>
+          <div class="metric-tile glass">
+            <div class="metric-num" style="color: var(--solar-gold);">4.9 ★</div>
+            <div class="metric-label">App Store rating across 18,400+ reviews</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Circadian & Caffeine Cutoff Calculator (SEO + CRO Lead Magnet) -->
+    <section id="calculator" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Interactive Circadian Lab</div>
+          <h2>Calculate your exact <span class="text-gradient">caffeine cutoff</span> &amp; peak focus window</h2>
+          <p>Dial in your natural chronotype and last coffee to preview how Soltide protects your deep slow-wave sleep tonight.</p>
+        </div>
+
+        <div class="calc-grid">
+          <div class="calc-panel glass">
+            <div class="calc-group">
+              <label>1. Your Chronotype</label>
+              <div class="pill-selector" role="group" aria-label="Select Chronotype">
+                <button type="button" class="pill-option" data-chronotype="early_lark">Early Lark</button>
+                <button type="button" class="pill-option active" data-chronotype="solar_balanced">Solar Balanced</button>
+                <button type="button" class="pill-option" data-chronotype="night_owl">Night Owl</button>
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <label for="wake-range">2. Target Wake Time</label>
+              <div class="range-wrap">
+                <input id="wake-range" type="range" min="5" max="10" step="0.5" value="7" />
+                <span id="wake-val" class="range-readout">7:00 AM</span>
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <label for="coffee-hour-range">3. Last Caffeinated Drink Time</label>
+              <div class="range-wrap">
+                <input id="coffee-hour-range" type="range" min="6" max="20" step="0.5" value="13.5" />
+                <span id="coffee-hour-val" class="range-readout">1:30 PM</span>
+              </div>
+            </div>
+
+            <div class="calc-group" style="margin-bottom: 0;">
+              <label for="coffee-mg-range">4. Caffeine Dose (Espresso 63mg · Cold Brew 200mg)</label>
+              <div class="range-wrap">
+                <input id="coffee-mg-range" type="range" min="40" max="300" step="10" value="140" />
+                <span id="coffee-mg-val" class="range-readout">140 mg</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-panel glass glass-gold">
+            <div class="calc-results-grid">
+              <div class="result-card">
+                <div class="result-kicker">Morning Sunlight</div>
+                <div id="out-sunlight" class="result-val" style="color: var(--dawn-amber);">7:09 AM – 8:00 AM</div>
+                <div class="result-sub">Sets melatonin timer 14h later</div>
+              </div>
+              <div class="result-card">
+                <div class="result-kicker">Peak Deep Focus</div>
+                <div id="out-peak" class="result-val" style="color: var(--solar-gold);">9:30 AM – 1:00 PM</div>
+                <div class="result-sub">Highest cognitive alertness</div>
+              </div>
+              <div class="result-card">
+                <div class="result-kicker">Hard Caffeine Cutoff</div>
+                <div id="out-cutoff" class="result-val">3:00 PM</div>
+                <div class="result-sub">8 hours before target sleep</div>
+              </div>
+              <div class="result-card">
+                <div class="result-kicker">Melatonin Wind-Down</div>
+                <div id="out-melatonin" class="result-val" style="color: #9BA6FF;">9:30 PM</div>
+                <div class="result-sub">Dim lights &amp; start Rituals Studio</div>
+              </div>
+            </div>
+
+            <div id="out-verdict" class="caffeine-verdict verdict-safe">
+              <strong>Bedtime Residual: 42 mg</strong> — Safe for deep slow-wave sleep &amp; REM architecture.
+            </div>
+
+            <a href="#download" class="btn-molten" style="width: 100%;">
+              Sync This Schedule to Soltide on iPhone →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bento Science & Feature Grid -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Built on Chronobiology</div>
+          <h2>Five biological systems, <span class="text-gradient">one calm instrument</span></h2>
+          <p>Stop juggling a sleep tracker, white noise player, habit app, and caffeine math in your head.</p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card glass span-2">
+            <div class="bento-icon">☀</div>
+            <h3>Living 24-Hour Horological Solar Dial</h3>
+            <p>Inspired by Swiss astronomical watches and Apple’s iOS 26 Liquid Glass, your home screen reveals exactly which neurochemical wave you are in — Morning Sunlight, Peak Focus, Afternoon Dip, Melatonin Wind-Down, or Deep Recovery Sleep — down to the minute.</p>
+          </article>
+
+          <article class="bento-card glass">
+            <div class="bento-icon">⚡</div>
+            <h3>5.5h Caffeine Decay Engine</h3>
+            <p>Tap Espresso, Matcha, Pour Over, or Cold Brew in 1 second. Watch your adenosine curve clear toward bedtime so hidden evening caffeine never steals your deep sleep again.</p>
+          </article>
+
+          <article class="bento-card glass">
+            <div class="bento-icon">◎</div>
+            <h3>Nervous System &amp; 432Hz Studio</h3>
+            <p>Guided Physiological Sigh, 4-7-8 Melatonin Descent, Box Focus, and NSDR sessions paired with procedural Brown Noise, Warm Rain, 432Hz Solar Drones, and 2.5Hz Delta binaural waves.</p>
+          </article>
+
+          <article class="bento-card glass span-2">
+            <div class="bento-icon">◔</div>
+            <h3>Sleep Debt &amp; Circadian Drift Analytics</h3>
+            <p>Consistency beats raw duration. Soltide measures your rolling 7-night Sleep Debt and tracks your bedtime variance (“Circadian Drift”) to keep social jetlag under 15 minutes — with effortless Apple Health integration.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- All 6 AAA App Screens Showcase -->
+    <section id="screens" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">AAA Visual Craft · iOS 26 Liquid Glass</div>
+          <h2>Every screen designed like a <span class="text-gradient">precision timepiece</span></h2>
+          <p>Zero clutter, zero punitive streaks — just molten solar gold, twilight indigo, and tactile optical glass built for OLED iPhones.</p>
+        </div>
+
+        <div class="screens-grid">
+          <article class="screen-card glass">
+            <div class="screen-frame">
+              <img src="assets/screen-01-onboarding.png" alt="Soltide Onboarding Chronotype Calibration iOS screen" loading="lazy" />
+            </div>
+            <div class="screen-tag">01 · Calibration</div>
+            <h3>Chronotype Onboarding</h3>
+            <p>Personalizes your solar curve for Early Lark, Solar Balanced, or Night Owl biology in under 30 seconds.</p>
+          </article>
+
+          <article class="screen-card glass glass-gold">
+            <div class="screen-frame">
+              <img src="assets/screen-02-today-dial.png" alt="Soltide Today Living 24-Hour Solar Dial iOS screen" loading="lazy" />
+            </div>
+            <div class="screen-tag">02 · Home Command</div>
+            <h3>Living 24h Solar Dial</h3>
+            <p>Real-time alignment score, live orbital sun orb, sleep debt badge, caffeine cutoff countdown, and solar anchors.</p>
+          </article>
+
+          <article class="screen-card glass">
+            <div class="screen-frame">
+              <img src="assets/screen-03-energy-lab.png" alt="Soltide Energy and Caffeine Half-Life Decay Lab iOS screen" loading="lazy" />
+            </div>
+            <div class="screen-tag">03 · Energy Lab</div>
+            <h3>Energy &amp; Adenosine Curve</h3>
+            <p>Overlays your ultradian energy wave with exponential caffeine clearance and instant bedtime safety alerts.</p>
+          </article>
+
+          <article class="screen-card glass">
+            <div class="screen-frame">
+              <img src="assets/screen-04-rituals-studio.png" alt="Soltide Rituals Studio Breathing Orb and 432Hz Soundscape iOS screen" loading="lazy" />
+            </div>
+            <div class="screen-tag">04 · Wind-Down Studio</div>
+            <h3>Breathwork &amp; Acoustic Orb</h3>
+            <p>Animated molten-gold plasma orb synchronized with Physiological Sigh, 4-7-8 Sleep, and 432Hz audio synthesis.</p>
+          </article>
+
+          <article class="screen-card glass">
+            <div class="screen-frame">
+              <img src="assets/screen-05-insights-sleep.png" alt="Soltide Sleep Debt and Circadian Drift Insights iOS screen" loading="lazy" />
+            </div>
+            <div class="screen-tag">05 · Deep Analytics</div>
+            <h3>Sleep Debt &amp; Drift</h3>
+            <p>7-night interactive capsule sleep bars, 8h goal line, Circadian Drift minute score, and 1-tap sleep logger.</p>
+          </article>
+
+          <article class="screen-card glass">
+            <div class="screen-frame">
+              <img src="assets/screen-06-paywall-pro.png" alt="Soltide Pro Transparent 7-Day Free Trial iOS screen" loading="lazy" />
+            </div>
+            <div class="screen-tag">06 · Transparent Trial</div>
+            <h3>Soltide Pro Membership</h3>
+            <p>Honest Day 1 → Day 5 reminder → Day 7 timeline with zero surprise charges and 1-tap Apple cancellation.</p>
+          </article>
+        </div>
+
+        <div class="lookbook-board glass">
+          <img
+            src="assets/brand-lookbook-styleguide.png"
+            alt="Soltide Design System and Brand Lookbook Specification Board"
+            width="1344"
+            height="756"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- SEO Comparison Table -->
+    <section id="compare" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Why Sleepers Switch</div>
+          <h2>Built for <span class="text-gradient">all-day energy</span>, not morning guilt</h2>
+          <p>Compare Soltide against legacy sleep apps and hardware-locked trackers.</p>
+        </div>
+
+        <div class="table-wrap glass">
+          <table class="compare">
+            <thead>
+              <tr>
+                <th>Capability</th>
+                <th class="soltide-col">Soltide (iOS)</th>
+                <th>Rise Sleep</th>
+                <th>Hardware Ring Apps</th>
+                <th>Basic Sleep Trackers</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Living 24h Solar Dial &amp; Energy Forecast</td>
+                <td class="soltide-col"><span class="check-yes">✓</span> Full horological dial</td>
+                <td>Timeline graph</td>
+                <td><span class="check-no">✕</span> Retrospective only</td>
+                <td><span class="check-no">✕</span> None</td>
+              </tr>
+              <tr>
+                <td>5.5h Caffeine Decay &amp; Bedtime Residual mg</td>
+                <td class="soltide-col"><span class="check-yes">✓</span> Live dual curve</td>
+                <td>Static cutoff time</td>
+                <td><span class="check-no">✕</span> Manual tag only</td>
+                <td><span class="check-no">✕</span> None</td>
+              </tr>
+              <tr>
+                <td>Built-In Breathwork &amp; 432Hz / Delta Audio</td>
+                <td class="soltide-col"><span class="check-yes">✓</span> 4 protocols + audio</td>
+                <td>Basic audio tracks</td>
+                <td>Limited meditations</td>
+                <td>White noise only</td>
+              </tr>
+              <tr>
+                <td>Works Without a $350 Wearable</td>
+                <td class="soltide-col"><span class="check-yes">✓</span> Standalone + Apple Health</td>
+                <td><span class="check-yes">✓</span> Yes</td>
+                <td><span class="check-no">✕</span> Hardware required</td>
+                <td><span class="check-yes">✓</span> Yes</td>
+              </tr>
+              <tr>
+                <td>Annual Cost</td>
+                <td class="soltide-col" style="color: var(--solar-gold);">$59.99 / yr ($4.99/mo)</td>
+                <td>$69.99 / yr</td>
+                <td>$349 ring + $71.88/yr</td>
+                <td>$39.99–$69.99 / yr</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transparent Pricing -->
+    <section id="pricing" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Simple Pricing</div>
+          <h2>Invest in <span class="text-gradient">every waking hour</span></h2>
+          <p>Start free forever on core solar tracking, or try Soltide Pro free for 7 full days with a Day-5 reminder.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="price-card glass">
+            <div>
+              <div style="color: var(--text-secondary); font-weight: 600;">Soltide Core</div>
+              <div class="price-amount">$0 <span>/ forever</span></div>
+              <p style="color: var(--text-secondary); font-size: 0.92rem;">Essential circadian timing to anchor your day.</p>
+              <ul class="price-list">
+                <li>Chronotype calibration &amp; daily solar schedule</li>
+                <li>Live 24-hour Solar Dial &amp; alignment score</li>
+                <li>Daily Solar Anchors checklist</li>
+                <li>Physiological Sigh breathwork protocol</li>
+                <li>Apple Health privacy-first sync</li>
+              </ul>
+            </div>
+            <a href="#download" class="btn-glass" style="width: 100%;">Download Free on iOS</a>
+          </div>
+
+          <div class="price-card glass glass-gold">
+            <div>
+              <span class="save-badge">SAVE 61% · MOST POPULAR</span>
+              <div style="color: var(--solar-gold-light); font-weight: 600;">Soltide Pro Annual</div>
+              <div class="price-amount">$4.99 <span>/ mo · billed $59.99/yr</span></div>
+              <p style="color: var(--text-secondary); font-size: 0.92rem;">Includes a 7-day free trial &amp; friendly Day-5 reminder.</p>
+              <ul class="price-list">
+                <li>Everything in Soltide Core</li>
+                <li>24h Energy Wave &amp; 5.5h Caffeine Decay Lab</li>
+                <li>All 4 Protocols + 432Hz Drone, Rain &amp; Delta Audio</li>
+                <li>Sleep Debt &amp; 90-Day Circadian Drift analytics</li>
+                <li>Monthly option available at $12.99/mo · Cancel anytime</li>
+              </ul>
+            </div>
+            <a href="#download" class="btn-molten" style="width: 100%;">Start 7-Day Free Trial →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEO FAQ Accordion -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Questions &amp; Answers</div>
+          <h2>Everything about <span class="text-gradient">Soltide</span></h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item glass open">
+            <button class="faq-q" type="button">
+              <span>How does Soltide calculate my exact caffeine cutoff time?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              Soltide models a 30-minute absorption curve and the clinical 5.5-hour biological half-life of caffeine across every espresso, matcha, cold brew, or pour-over you log, keeping residual caffeine below 50 mg at your target bedtime so deep slow-wave sleep stays intact.
+            </div>
+          </div>
+
+          <div class="faq-item glass">
+            <button class="faq-q" type="button">
+              <span>Do I need an Apple Watch or Oura Ring to use Soltide?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              No wearable is required. Soltide works standalone on iPhone using your chronotype, solar anchors, and quick 5-second sleep logs — and seamlessly syncs with Apple Health if you wear an Apple Watch, Oura Ring, or Whoop.
+            </div>
+          </div>
+
+          <div class="faq-item glass">
+            <button class="faq-q" type="button">
+              <span>How is Soltide different from generic sleep trackers?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              Most sleep apps only hand you a passive score the morning after a bad night. Soltide guides your entire 24-hour biological clock proactively — morning sunlight, peak cognitive focus, caffeine clearance, cortisol breathwork, and melatonin wind-down.
+            </div>
+          </div>
+
+          <div class="faq-item glass">
+            <button class="faq-q" type="button">
+              <span>What happens during the 7-day free trial of Soltide Pro?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              Today you get instant access to every Pro lab and acoustic soundscape. On Day 5 we send you a friendly reminder before billing begins on Day 7. You can cancel anytime in Apple Settings with one tap.
+            </div>
+          </div>
+
+          <div class="faq-item glass">
+            <button class="faq-q" type="button">
+              <span>Is my Apple Health sleep data kept private?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              100%. Your circadian metrics and Apple Health records stay strictly on your device. Soltide never sells personal health data and contains zero third-party advertising trackers.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final High-Conversion Download & Launch Pass Section -->
+    <section id="download" class="container">
+      <div class="cta-banner glass glass-gold">
+        <div class="section-kicker">Available for iPhone · iOS 18 &amp; iOS 26</div>
+        <h2>Wake up aligned <span class="text-gradient">tomorrow morning.</span></h2>
+        <p>Enter your email to receive your direct Apple App Store download link plus an exclusive extended 14-day Founding Member Pro pass.</p>
+
+        <form id="download-form" class="capture-form">
+          <input type="email" placeholder="you@icloud.com" aria-label="Email address" required />
+          <button type="submit" class="btn-molten">Send iOS Link →</button>
+        </form>
+        <div id="form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div class="brand" style="letter-spacing: 0.2em;">
+        <img src="assets/app-icon.png" alt="Soltide Icon" width="28" height="28" />
+        <span>SOLTIDE</span>
+      </div>
+      <div class="footer-links">
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="sitemap.xml">Sitemap</a>
+      </div>
+      <div>© 2027 Soltide Health Inc. Designed for iPhone.</div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

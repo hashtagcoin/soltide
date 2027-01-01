@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "Soltide",
+    "slug": "soltide",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "scheme": "soltide",
+    "plugins": [
+      "react-native-iap"
+    ],
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#07090F"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.soltide.app",
+      "buildNumber": "1",
+      "backgroundColor": "#07090F",
+      "usesAppleSignIn": false,
+      "infoPlist": {
+        "NSHealthShareUsageDescription": "Soltide reads your sleep stages and sleep duration from Apple Health to calculate your Circadian Alignment Score and Sleep Debt.",
+        "NSHealthUpdateUsageDescription": "Soltide saves mindful breathwork and NSDR recovery sessions to Apple Health.",
+        "UIBackgroundModes": ["audio"],
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "config": {
+        "usesNonExemptEncryption": false
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/icon.png",
+      "name": "Soltide — Circadian Sleep & Energy",
+      "shortName": "Soltide",
+      "themeColor": "#07090F",
+      "backgroundColor": "#07090F"
+    },
+    "extra": {
+      "storeKitProducts": {
+        "annual": "com.soltide.pro.annual",
+        "monthly": "com.soltide.pro.monthly"
+      },
+      "eas": {
+        "projectId": "soltide-ios-production"
+      }
+    }
+  }
+}

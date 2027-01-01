@@ -1,0 +1,50 @@
+{
+  "bundleId": "com.soltide.app",
+  "sku": "SOLTIDE-IOS-2027",
+  "primaryCategory": "Health & Fitness",
+  "secondaryCategory": "Lifestyle",
+  "releaseOption": "MANUAL",
+  "ageRating": "4+",
+  "localizations": {
+    "en-US": {
+      "name": "Soltide: Circadian Sleep Clock",
+      "subtitle": "Energy, Caffeine & Sleep Debt",
+      "keywords": "rhythm,melatonin,cutoff,cortisol,breathwork,soundscape,chronotype,solar,wake,focus,tracker,health,nsdr",
+      "promotionalText": "Crafted for iOS 26 Liquid Glass. Sync your living 24h Solar Dial, track 5.5h caffeine decay, and erase sleep debt with a transparent 7-day free trial.",
+      "supportUrl": "https://soltide.app/support.html",
+      "marketingUrl": "https://soltide.app/",
+      "privacyPolicyUrl": "https://soltide.app/privacy.html",
+      "whatsNew": "Initial release of Soltide featuring the living 24-hour Solar Dial, 5.5-hour Caffeine Decay Lab, Rituals Studio breathwork & 432Hz soundscapes, Sleep Debt & Circadian Drift insights, and Apple Health sync."
+    },
+    "es-MX": {
+      "name": "Soltide: Reloj Circadiano",
+      "subtitle": "Sueño, Cafeína y Energía",
+      "keywords": "rise,oura,endel,alarm,deep,rem,bedtime,sunlight,coffee,adenosine,anxiety,calm,432hz,delta,binaural,nap"
+    }
+  },
+  "subscriptionGroup": "Soltide Pro",
+  "subscriptions": [
+    {
+      "productId": "com.soltide.pro.annual",
+      "referenceName": "Soltide Pro Annual",
+      "duration": "1 Year",
+      "priceUsd": "59.99",
+      "introOffer": "Free Trial - 1 Week"
+    },
+    {
+      "productId": "com.soltide.pro.monthly",
+      "referenceName": "Soltide Pro Monthly",
+      "duration": "1 Month",
+      "priceUsd": "12.99",
+      "introOffer": null
+    }
+  ],
+  "screenshots": [
+    "01-solar-dial.png",
+    "02-caffeine-lab.png",
+    "03-rituals-studio.png",
+    "04-sleep-insights.png",
+    "05-chronotype-setup.png",
+    "06-transparent-trial.png"
+  ]
+}

@@ -1,0 +1,9 @@
+node_modules/
+.expo/
+.expo-home/
+.tmp/
+dist/
+ios/
+android/
+*.log
+.DS_Store
